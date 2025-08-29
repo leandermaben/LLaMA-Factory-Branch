@@ -714,5 +714,703 @@
       "prompt": "content"
     },
     "folder": "python"
+  },
+  "code_edit_train": {
+    "file_name": "code_edit/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "code_edit_val": {
+    "file_name": "code_edit/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "code_edit_lite_train": {
+    "file_name": "code_edit_lite/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "code_edit_lite_val": {
+    "file_name": "code_edit_lite/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  },
+  "backslash_prelim_sft_train": {
+    "file_name": "/data/tir/projects/tir7/user_data/lmaben/rl/agent_memory/sft/prelim_sft/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_prelim_sft_val": {
+    "file_name": "/data/tir/projects/tir7/user_data/lmaben/rl/agent_memory/sft/prelim_sft/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_gcd_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/gcd/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_gcd_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/gcd/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_knight_swap_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/knight_swap/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_knight_swap_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/knight_swap/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_ab_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/ab/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_ab_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/ab/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_jugs_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/jugs/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_jugs_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/jugs/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_rotten_oranges_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/rotten_oranges/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_rotten_oranges_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/rotten_oranges/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_number_sorting_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/number_sorting/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_number_sorting_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/number_sorting/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_combined_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/combined/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v2_combined_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/combined/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  
+  "backslash_baseline_sft_v2_ab_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/baselines/ab/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_baseline_sft_v2_ab_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/baselines/ab/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_baseline_sft_v2_gcd_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/baselines/gcd/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_baseline_sft_v2_gcd_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v2/baselines/gcd/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_debug_train": {
+    "file_name": "/data/user_data/lmaben/tir7/rl/agent_memory/sft/v2/debug/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_debug_val": {
+    "file_name": "/data/user_data/lmaben/tir7/rl/agent_memory/sft/v2/debug/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v3_gcd_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v3/gcd/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v3_gcd_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v3/gcd/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v3_ab_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v3/ab/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v3_ab_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v3/ab/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v3_number_sorting_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v3/number_sorting/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v3_number_sorting_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v3/number_sorting/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_gcd_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/gcd/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_gcd_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/gcd/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_ab_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/ab/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_ab_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/ab/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_number_sorting_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/number_sorting/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_number_sorting_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/number_sorting/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_rotten_oranges_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/rotten_oranges/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_rotten_oranges_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/rotten_oranges/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_course_schedule_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/course_schedule/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_course_schedule_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/course_schedule/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_loo_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/loo/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_loo_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/loo/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_math_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/math/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_math_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/math/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_math_mix_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/math_mix/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_math_mix_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/math_mix/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_debug_ab_train": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/debug_ab/train.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
+  },
+  "backslash_sft_v4_debug_ab_val": {
+    "file_name": "/scratch/lmaben/backslash/data/sft/v4/debug_ab/val.jsonl",
+    "formatting":"sharegpt",
+    "columns": {
+      "messages": "conversations"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant",
+      "system_tag": "system"
+    }
   }
+
 }

@@ -253,6 +253,8 @@ def _get_preprocessed_dataset(
             desc="Running tokenizer on dataset",
         )
 
+    # breakpoint()
+
     dataset = dataset.map(
         dataset_processor.preprocess_dataset,
         batched=True,
@@ -298,9 +300,10 @@ def get_dataset(
 
         if data_args.streaming:
             raise ValueError("Turn off `streaming` when saving dataset to disk.")
-
+    # breakpoint()
     # Load and preprocess dataset
     with training_args.main_process_first(desc="load dataset", local=(not data_args.data_shared_file_system)):
+        # breakpoint()
         dataset = _get_merged_dataset(data_args.dataset, model_args, data_args, training_args, stage)
         eval_dataset = _get_merged_dataset(
             data_args.eval_dataset,

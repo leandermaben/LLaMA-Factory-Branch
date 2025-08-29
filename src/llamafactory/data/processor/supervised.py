@@ -12,9 +12,11 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
+import json
 from collections import defaultdict
 from dataclasses import dataclass
 from typing import TYPE_CHECKING, Any, Optional
+import numpy as np
 
 from ...extras import logging
 from ...extras.constants import IGNORE_INDEX
@@ -46,6 +48,11 @@ class SupervisedDatasetProcessor(DatasetProcessor):
         )
         encoded_pairs = self.template.encode_multiturn(self.tokenizer, messages, system, tools)
         total_length = len(input_ids) + (1 if self.template.efficient_eos else 0)
+        # print('----------Prompt----------')
+        # print(self.tokenizer.decode(encoded_pairs[0][0], skip_special_tokens=False))
+        # print('----------Response----------')
+        # print(self.tokenizer.decode(encoded_pairs[0][1], skip_special_tokens=False))
+        # breakpoint()
         if self.data_args.mask_history:
             encoded_pairs = encoded_pairs[::-1]  # high priority for last turns
 
@@ -69,6 +76,27 @@ class SupervisedDatasetProcessor(DatasetProcessor):
 
             if self.data_args.mask_history and turn_idx != 0:  # train on the last turn only
                 target_label = [IGNORE_INDEX] * target_len
+            elif self.data_args.train_on_partial_assistant:
+                # Encode <target> without special tokens
+                target_tag_token_ids = self.tokenizer.encode("<|target|>", add_special_tokens=False)
+                tag_len = len(target_tag_token_ids)
+
+                arr = np.array(target_ids, dtype=np.int64)
+                tag = np.array(target_tag_token_ids, dtype=np.int64)
+
+                # Sliding-window match: shape (seq_len - tag_len + 1, tag_len)
+                windows = arr[np.arange(len(arr) - tag_len + 1)[:, None] + np.arange(tag_len)]
+                matches = np.all(windows == tag, axis=1)
+
+                match_indices = np.where(matches)[0]
+                if len(match_indices) == 0:
+                    target_label = [IGNORE_INDEX] * len(target_ids)
+                else:
+                    target_start = match_indices[0]
+                    # Remove <target> tokens from target_ids
+                    target_ids = target_ids[:target_start] + target_ids[target_start + tag_len:]
+                    # Create labels
+                    target_label = [IGNORE_INDEX] * target_start + target_ids[target_start:]
             else:
                 target_label = target_ids
 
@@ -83,11 +111,23 @@ class SupervisedDatasetProcessor(DatasetProcessor):
             input_ids += [self.tokenizer.eos_token_id]
             labels += [self.tokenizer.eos_token_id]
 
+        # first_target_idx = -1
+        # for i in range(len(labels)):
+        #     if labels[i] !=-100:
+        #         first_target_idx = i
+        #         break
+        
+        # #breakpoint()
+        # assert len(input_ids) == len(labels)
+        # print('----------Target----------')
+        # print(self.tokenizer.decode(input_ids[first_target_idx:], skip_special_tokens=False))
+
         return input_ids, labels
 
     def preprocess_dataset(self, examples: dict[str, list[Any]]) -> dict[str, list[Any]]:
         # build inputs with format `<bos> X Y <eos>` and labels with format `<ignore> ... <ignore> Y <eos>`
         # for multiturn examples, we only mask the prompt part in each prompt-response pair.
+        # breakpoint()
         model_inputs = defaultdict(list)
         for i in range(len(examples["_prompt"])):
             if len(examples["_prompt"][i]) % 2 != 1 or len(examples["_response"][i]) != 1:

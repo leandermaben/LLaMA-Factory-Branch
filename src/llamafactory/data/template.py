@@ -138,6 +138,7 @@ class Template:
         Turn 0: prefix + system + query        resp
         Turn t: query                          resp.
         """
+        # breakpoint()
         system = system or self.default_system
         encoded_messages = []
         for i, message in enumerate(messages):

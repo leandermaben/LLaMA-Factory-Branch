@@ -55,6 +55,10 @@ class DataArguments:
         default=False,
         metadata={"help": "Whether or not to mask the history and train on the last turn only."},
     )
+    train_on_partial_assistant: bool = field(
+        default=False,
+        metadata={"help": "Whether or not to train on the partial text denoted after (<|target|>) part of assistant response."},
+    )
     streaming: bool = field(
         default=False,
         metadata={"help": "Enable dataset streaming."},
